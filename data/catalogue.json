@@ -5075,7 +5075,7 @@
    "kind": "Problem",
    "number": "Question 2",
    "title": "To feed the parking meter or not",
-   "status": "corrected",
+   "status": "stated-precisely",
    "source": "mit-14-121",
    "locator": "MIT 14.121, Problem Set 2, Question 2",
    "pages": "1",
@@ -5222,7 +5222,7 @@
        ]
       },
       {
-       "role": "Corrected statement",
+       "role": "Precise statement",
        "title": "With strictly concave utility, both groups present forces m > pf",
        "statement": "Let ${u:\\mathbb{R}\\to\\mathbb{R}}$ be infinitely differentiable, strictly increasing and concave. A citizen with wealth ${w}$ who feeds the meter pays ${m};$ one who parks illegally is fined ${f}$ with probability ${p\\in[0,1]}.$ The gain from feeding the meter is\n$$\\begin{gathered}\\Delta(w)=u(w-m)\\\\-\\big[p\\,u(w-f)+(1-p)\\,u(w)\\big].\\end{gathered}$$ Citizens’ wealth ranges over ${[\\underline w,\\bar w]};$ a citizen feeds the meter when ${\\Delta>0}$ and parks illegally otherwise. If ${u}$ is strictly concave, ${\\Delta}$ is decreasing in wealth on that range and both groups are present, then ${pf<m}.$",
        "assumptions": [
@@ -5479,7 +5479,7 @@
    "kind": "Problem",
    "number": "Question 1",
    "title": "CES demand and the elasticity of substitution",
-   "status": "corrected",
+   "status": "stated-precisely",
    "source": "mit-14-121",
    "locator": "MIT 14.121, Problem Set 3, Question 1",
    "pages": "1",
@@ -5502,7 +5502,7 @@
        ]
       },
       {
-       "role": "Corrected statement",
+       "role": "Precise statement",
        "title": "For ρ ≠ 0, 1, the CES elasticity of substitution is 1/(1 − ρ)",
        "statement": "Let ${u_\\rho(x)=(x_1^\\rho+x_2^\\rho)^{1/\\rho}}$ on ${\\mathbb{R}^2_+},$ and let ${p\\gg 0}$ and ${w>0}.$ Walrasian demand ${x(p,w)}$ is the set of utility-maximizing bundles in ${B(p,w)},$ and the value of the problem is the indirect utility. A number ${\\xi}$ is the elasticity of substitution at ${(p,w)}$ if, for ${p_1}$ near its value with ${p_2}$ fixed, demand is a single strictly positive bundle ${(x_1,x_2)}$ whose ratio ${x_1/x_2}$ is differentiable in ${p_1},$ and\n$$\\xi=-\\frac{\\partial(x_1/x_2)}{\\partial(p_1/p_2)}\\cdot\\frac{p_1/p_2}{x_1/x_2}.$$\nIf ${\\rho\\neq 0}$ and ${\\rho\\neq 1},$ every elasticity of substitution at ${(p,w)}$ equals ${1/(1-\\rho)},$ and ${1/(1-\\rho)}$ is the elasticity whenever demand contains a strictly positive bundle:\n$$\\xi_{12}(p,w)=\\frac{1}{1-\\rho}.$$",
        "assumptions": [
@@ -5879,7 +5879,7 @@
    "kind": "Problem",
    "number": "Question 1",
    "title": "Recovering utility from the expenditure function",
-   "status": "corrected",
+   "status": "stated-precisely",
    "source": "mit-14-121",
    "locator": "MIT 14.121, Problem Set 4, Question 1",
    "pages": "1",
@@ -5914,7 +5914,7 @@
        ]
       },
       {
-       "role": "Corrected statement",
+       "role": "Precise statement",
        "title": "With p₂ > 0, bundles costing at most e(1, p₂, u₀) give at most u₀",
        "statement": "Let ${u}$ be a utility function on ${\\mathbb{R}^2_+}$ that is continuous, strictly increasing and quasi-concave, with expenditure function ${e(p_1,p_2,\\bar u)=p_1p_2\\bar u/(p_1+p_2)}$: at all prices ${p_1,p_2>0},$ the cheapest bundle at least as good as a bundle ${x}$ costs exactly ${e(p_1,p_2,u(x))}.$ Let ${u_0}$ be a utility level, ${0\\le x_1\\le u_0}$ and ${p_2>0}.$ Then every ${x_2}$ such that ${(x_1,x_2)}$ is affordable at prices ${(1,p_2)}$ with wealth ${e(1,p_2,u_0)=p_2u_0/(1+p_2)}$ has ${u(x_1,x_2)\\le u_0}.$",
        "assumptions": [
@@ -6059,7 +6059,7 @@
    "kind": "Problem",
    "number": "Question 1",
    "title": "How deadweight loss changes with the tax",
-   "status": "corrected",
+   "status": "stated-precisely",
    "source": "mit-14-121",
    "locator": "MIT 14.121, Problem Set 5, Question 1",
    "pages": "1",
@@ -6093,7 +6093,7 @@
        ]
       },
       {
-       "role": "Corrected statement",
+       "role": "Precise statement",
        "title": "Measure (3.I.6) has zero slope at t = 0 and positive slope after",
        "statement": "A consumer with utility function ${u}$ on ${\\mathbb{R}^L_+}$ has wealth ${w>0}$ and faces initial prices ${p^0\\gg0}.$ A tax ${t}$ per unit of good 1 moves the prices to ${p^1},$ with good-1 price ${p_1^0+t>0}$ and all other prices unchanged. Let ${u^0=v(p^0,w)}$ be the maximal utility on the budget set ${B(p^0,w)},$ with ${u^0>u(0)},$ and for good-1 prices ${r}$ between ${p_1^0}$ and ${p_1^0+s},$ for all taxes ${s}$ near ${t},$ let ${h(r)}$ be a Hicksian demand bundle at level ${u^0},$ other prices fixed at ${p^0}.$ With ${\\bar p_1=p_1^0+t},$ the measure (3.I.6) is\n$$L_6(t)=\\int_{p_1^0}^{\\bar p_1}\\big[h_1(r)-h_1(\\bar p_1)\\big]\\,dr.$$\nThen at ${t=0}$ every derivative of ${L_6}$ at ${t}$ is ${0};$ and at ${t>0},$ if ${h_1}$ is strictly decreasing in the good-1 price from ${p_1^0}$ on and has a negative derivative at ${p_1^0+t},$ every derivative of ${L_6}$ at ${t}$ is positive.",
        "assumptions": [
@@ -6116,7 +6116,7 @@
        ]
       },
       {
-       "role": "Corrected statement",
+       "role": "Precise statement",
        "title": "Measure (3.I.5) has zero slope at t = 0",
        "statement": "A consumer with utility function ${u}$ on ${\\mathbb{R}^L_+}$ has wealth ${w>0}$ and faces initial prices ${p^0\\gg0}.$ A tax ${t}$ per unit of good 1 moves the prices to ${p^1},$ with good-1 price ${p_1^0+t>0}$ and all other prices unchanged. For every tax ${s}$ near ${t},$ let ${x(s)}$ be a Walrasian demand bundle at the taxed prices and wealth ${w},$ with utility ${u^1(s)}$ above ${u(0)},$ and let ${E(s)=e(p^0,u^1(s))}$ be the least cost at the initial prices of reaching ${u^1(s)}.$ The deadweight loss (3.I.5) is\n$$L_5(t)=w-t\\,x_1(t)-E(t).$$\nIf ${u}$ is locally nonsatiated, then at ${t=0}$ every derivative of ${L_5}$ at ${t}$ is ${0}.$",
        "assumptions": [
@@ -6185,7 +6185,7 @@
    "kind": "Problem",
    "number": "Question 2",
    "title": "Substitutes in compensated demand",
-   "status": "corrected",
+   "status": "stated-precisely",
    "source": "mit-14-121",
    "locator": "MIT 14.121, Problem Set 5, Question 2",
    "pages": "1",
@@ -6199,7 +6199,7 @@
        "statement": "For a utility function ${u}$ on ${\\mathbb{R}^L_+},$ the Hicksian demand ${h(p,\\bar u)}$ consists of the bundles of least cost ${p\\cdot x}$ among those with ${u(x)\\ge\\bar u}.$ Goods ${i}$ and ${j}$ are *substitutes* at ${(p,\\bar u)}$ if, for good-${j}$ prices near ${p_j}$ with the other prices fixed, the Hicksian demand is a single bundle whose ${i}$-th coordinate has a derivative ${\\partial h_i/\\partial p_j\\ge0}$ at ${p_j}.$ As printed: for every utility function ${u},$ price vector ${p},$ level ${\\bar u}$ and good ${i},$ there is a good ${j\\neq i}$ such that ${i}$ and ${j}$ are substitutes at ${(p,\\bar u)}.$"
       },
       {
-       "role": "Corrected statement",
+       "role": "Precise statement",
        "title": "With at least two goods, every good has a substitute",
        "statement": "For a utility function ${u}$ on ${\\mathbb{R}^L_+},$ the Hicksian demand ${h(p,\\bar u)}$ consists of the bundles of least cost ${p\\cdot x}$ among those with ${u(x)\\ge\\bar u}.$ Goods ${i}$ and ${j}$ are *substitutes* at ${(p,\\bar u)}$ if, for good-${j}$ prices near ${p_j}$ with the other prices fixed, the Hicksian demand is a single bundle whose ${i}$-th coordinate has a derivative ${\\partial h_i/\\partial p_j\\ge0}$ at ${p_j}.$ Suppose there are at least two goods, ${p\\gg0},$ and near ${p}$ the Hicksian demand at level ${\\bar u}$ is a single bundle, each coordinate of which is differentiable at ${p}.$ Then every good ${i}$ has a good ${j\\neq i}$ such that ${i}$ and ${j}$ are substitutes at ${(p,\\bar u)}.$",
        "assumptions": [
@@ -6426,7 +6426,7 @@
    "kind": "Problem",
    "number": "Question 2",
    "title": "Pricing against a shifting demand curve",
-   "status": "corrected",
+   "status": "stated-precisely",
    "source": "mit-14-121",
    "locator": "MIT 14.121, Problem Set 6, Question 2",
    "pages": "1",
@@ -6454,7 +6454,7 @@
        ]
       },
       {
-       "role": "Corrected statement",
+       "role": "Precise statement",
        "title": "With price at least cost, concave demand makes profit concave",
        "statement": "Let ${P}$ be an open interval of prices and ${Q(p,\\theta)}$ a demand curve that, for every ${\\theta},$ is non-increasing, differentiable and strictly positive in ${p}$ on ${P}.$ The firm chooses ${p\\in P}$ to maximize the profit ${(p-c)\\,Q(p,\\theta)}$ for a constant unit cost ${c}.$ If ${c\\le p}$ for every ${p\\in P},$ then for every ${\\theta}$: whenever ${Q(\\cdot,\\theta)}$ is concave on ${P},$ so is the profit ${p\\mapsto(p-c)\\,Q(p,\\theta)}.$",
        "assumptions": [
